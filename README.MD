@@ -6,7 +6,7 @@ I'm a Software Engineer at Accenture, passionate about building scalable web app
 
 I enjoy working across the full stack, exploring backend architectures, and building applications integrated with AI.
 
-🌐 **Portfolio:** [Your Portfolio](https://portfolio-kappa-green-h1j3yymqzo.vercel.app/)  
+🌐 **Portfolio:** [Portfolio](https://portfolio-kappa-green-h1j3yymqzo.vercel.app/)  
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ashish-singh-bbg/)
 
 ---
