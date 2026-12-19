@@ -87,9 +87,11 @@ I enjoy working across the full stack, exploring backend architectures, and buil
 </p>
 ---
 
-### 📈 Contribution Graph
+### 📈 Developer Activity
 
-[![Ashish's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ashish-bbg&theme=tokyo-night&hide_border=true)](https://github.com/Ashish-bbg)
+![](./profile-summary-card-output/github_dark/0-profile-details.svg)
+
+![](./profile-summary-card-output/github_dark/4-productive-time.svg)
 
 
 ### 🤝 Let's Connect!
